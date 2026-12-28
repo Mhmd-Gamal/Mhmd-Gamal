@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="154" viewBox="0 0 800 154" role="img" aria-labelledby="title desc">
+  <title id="title">Correct answers by manual order</title>
+  <desc id="desc">Plain prompt, 20 questions. Moving the newer manual from first to last changed Qwen2.5-1.5B from 18 to 2 correct answers and Qwen2.5-3B from 10 to 14.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; font-size: 21px; font-weight: 600; fill: #1f2937; font-variant-numeric: tabular-nums }
+    .header text { font-size: 19px; font-weight: 500; fill: #475569 }
+    .bg { fill: #f6f8fa }
+    .line { stroke: #d0d7de }
+    .track { fill: #dce3ea }
+    .first { fill: #0969da }
+    .last { fill: #087c72 }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #f0f6fc }
+      .header text { fill: #c3cfde }
+      .bg { fill: #151d27 }
+      .line { stroke: #344150 }
+      .track { fill: #344150 }
+      .first { fill: #69afff }
+      .last { fill: #4ed6ba }
+    }
+  </style>
+  <rect class="bg" width="800" height="154" rx="10"/>
+  <g class="header">
+    <text x="22" y="33">Correct answers</text>
+    <text x="210" y="33">Newer manual first</text>
+    <text x="508" y="33">Newer manual last</text>
+  </g>
+  <path class="line" d="M22 49.5 H778"/>
+  <g transform="translate(0 80)">
+    <text x="22" y="7">Qwen2.5-1.5B</text>
+    <g transform="translate(210 0)">
+      <rect class="track" y="-9" width="190" height="18" rx="4"/>
+      <rect class="first" y="-9" width="171" height="18" rx="4"/>
+      <text x="267" y="7" text-anchor="end">18/20</text>
+    </g>
+    <g transform="translate(508 0)">
+      <rect class="track" y="-9" width="190" height="18" rx="4"/>
+      <rect class="last" y="-9" width="19" height="18" rx="4"/>
+      <text x="267" y="7" text-anchor="end">2/20</text>
+    </g>
+  </g>
+  <g transform="translate(0 124)">
+    <text x="22" y="7">Qwen2.5-3B</text>
+    <g transform="translate(210 0)">
+      <rect class="track" y="-9" width="190" height="18" rx="4"/>
+      <rect class="first" y="-9" width="95" height="18" rx="4"/>
+      <text x="267" y="7" text-anchor="end">10/20</text>
+    </g>
+    <g transform="translate(508 0)">
+      <rect class="track" y="-9" width="190" height="18" rx="4"/>
+      <rect class="last" y="-9" width="133" height="18" rx="4"/>
+      <text x="267" y="7" text-anchor="end">14/20</text>
+    </g>
+  </g>
+</svg>
