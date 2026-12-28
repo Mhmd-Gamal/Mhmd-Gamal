@@ -1,10 +1,10 @@
 ## How I evaluate language models
 
-I build [tools to measure accuracy and latency](https://github.com/Mhmd-Gamal/LLM-Evaluation-Pipeline) and run paired tests to find out why an answer changes. I keep the task fixed and vary one detail, such as [who asks the question](https://github.com/Mhmd-Gamal/role-leakage-tests) or [whether the user suggests an answer](https://github.com/Mhmd-Gamal/hint-tracing-tests).
+I build [tools to measure accuracy and latency](https://github.com/Mhmd-Gamal/LLM-Evaluation-Pipeline) and run paired tests to find out why an answer changes. I keep the task fixed and vary one detail, such as [who asks the question](https://github.com/Mhmd-Gamal/role-leakage-tests) or [whether the user suggests an answer](https://github.com/Mhmd-Gamal/hint-tracing-tests). These tests help teams building retrieval systems find brittle behavior before it reaches users.
 
 ### When two manuals disagree
 
-For one fictional press, the 2023 manual gives a bolt torque of **85 Nm** and the 2026 edition gives **95 Nm**. I tested 20 cases like this. With a plain prompt, putting the newer manual first helped the smaller model and hurt the larger one.
+For one fictional press, the 2023 manual gives a bolt torque of **85 Nm** and the 2026 edition gives **95 Nm**. I tested 20 cases like this. **With a plain prompt, putting the newer manual first helped the smaller model and hurt the larger one.** The cases use invented machines, so the result is exploratory. A correct answer gives the newer manual's value (95 Nm in this example).
 
 [![Correct answers with the plain prompt. With the newer manual first and then last, Qwen2.5-1.5B scored 18/20 and 2/20, while Qwen2.5-3B scored 10/20 and 14/20.](manual-order.svg)](https://github.com/Mhmd-Gamal/rag-conflict-tests/blob/main/results/summary.md)
 
